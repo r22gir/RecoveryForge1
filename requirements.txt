@@ -1,0 +1,45 @@
+# Core Recovery
+python-tsk>=0.2.0
+# PhotoRec and Scalpel are system-level tools, called via subprocess
+
+# AI & ML
+torch>=2.0.0
+torchvision>=0.15.0
+scikit-learn>=1.3.0
+ultralytics>=8.0.0
+
+# OCR
+pytesseract>=0.3.10
+
+# Image Analysis
+Pillow>=10.0.0
+exifread>=3.0.0
+iptcinfo3>=2.1.0
+opencv-python-headless>=4.8.0
+imagehash>=4.3.0
+geopy>=2.4.0
+
+# Drive Health
+pySMART>=1.3.0
+
+# Deduplication
+ssdeep>=3.4
+
+# GUI
+PyQt6>=6.5.0
+
+# Reporting
+jinja2>=3.1.0
+
+# Automation
+APScheduler>=3.10.0
+
+# Database
+# sqlite3 is built-in
+
+# Security
+cryptography>=41.0.0
+
+# Utilities
+tqdm>=4.65.0
+pyyaml>=6.0.0
